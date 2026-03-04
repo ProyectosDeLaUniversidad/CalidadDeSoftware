@@ -1,0 +1,3 @@
+[submodule "screen-play-fakestoreapi"]
+	path = screen-play-fakestoreapi
+	url = https://github.com/sebastianmora3/screen-play-fakestoreapi.git
